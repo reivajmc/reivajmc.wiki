@@ -3,6 +3,8 @@
 
 [Type Inference](Type Inference)
 
+Type Inference
+
 ---
 ## String Interpolation
 
